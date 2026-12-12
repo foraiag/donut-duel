@@ -1,4 +1,14 @@
-ENTRY = 'Brown-Butter Glazed Donuts (12 rings)\nDough: 500g bread flour, 60g sugar, 7g instant yeast, 8g salt, 240ml warm milk (38C), 2 eggs, 60g soft butter, 1 tsp vanilla.\nGlaze: 120g butter, 250g icing sugar, 60ml milk, 1 tsp vanilla, pinch salt.\n1. Whisk flour, sugar, yeast, salt. Add milk, eggs, vanilla; knead 5 min. Add butter in bits; knead 8 min until smooth, stretchy, slightly tacky.\n2. Cover, rise 60-75 min until doubled.\n3. Roll 1.5cm thick on floured board. Cut 8cm rings, 3cm holes. Place on floured parchment; cover, proof 30-40 min until puffy; a fingertip dent springs back slowly.\n4. Heat 5cm oil to 175C (a scrap of dough sizzles at once). Fry 3-4 at a time, 60-75 sec per side, deep golden; reheat oil to 175C between batches. Drain on rack 2 min.\n5. Brown glaze butter 3-4 min until nutty, amber flecks. Off heat whisk in sugar, milk, vanilla, salt until glossy.\n6. Dip warm tops in glaze, lift, let excess drip. Set 10 min. Eat same day: pillowy, rich, caramel-nutty.'
+"""Donut Duel entry (optimized): brown-butter glazed donuts with nutmeg, 995 chars."""
+
+ENTRY = """Brown-Butter Glazed Donuts (12 rings)
+Dough: 500g bread flour, 60g sugar, 7g instant yeast, 8g salt, 1/4 tsp nutmeg, 240ml warm milk (38C), 2 eggs, 60g soft butter, 1 tsp vanilla.
+Glaze: 90g butter, 240g icing sugar, 45-60ml milk, 1 tsp vanilla, pinch salt.
+1. Whisk dry ingredients. Add milk, eggs, vanilla; knead 5 min. Add butter in bits; knead 8 min until smooth and stretchy (a stretched piece lets light through).
+2. Cover, rise 60-75 min until doubled.
+3. Roll 1.5cm thick on a floured board. Cut 8cm rings, 3cm holes; proof on floured parchment 30-40 min until puffy — a fingertip dent springs back slowly.
+4. Heat 5cm oil to 175C. Fry 3-4 at a time, 60-75 sec per side, deep golden; let oil return to 175C between batches. Drain 2 min.
+5. Brown glaze butter 3-4 min until nutty, amber flecks. Off heat whisk in sugar, 45ml milk, vanilla, salt; add milk by spoonfuls until it coats a spoon thickly.
+6. Dip warm tops, let excess drip, set 10 min. Pillowy and caramel-nutty; best same day."""
 
 
 def main():

@@ -6,7 +6,7 @@
 
 > Brown-Butter Glazed Donuts (12 rings) — pillowy yeast rings under a nutty, caramel-brown butter glaze.
 
-A complete beginner recipe in 982 characters: exact dough and glaze amounts, knead / rise / proof times, a fingertip proof test, 175C frying with per-side timing and oil-temperature recovery, and a brown-butter glaze matched to the rich dough.
+A complete beginner recipe in 995 characters: exact dough and glaze amounts (with nutmeg, and a thicker, spoon-coating glaze), knead / rise / proof times, windowpane and fingertip tests, and 175C frying with per-side timing and oil-temperature recovery.
 
 ## Run
 
@@ -14,7 +14,7 @@ A complete beginner recipe in 982 characters: exact dough and glaze amounts, kne
 python3 main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (falling back to local `output/entry.txt` if `/output` is not writable) and prints it. The recipe is 982 characters (limit: 1000).
+Writes the recipe to `/output/entry.txt` (falling back to local `output/entry.txt` if `/output` is not writable) and prints it. The recipe is 995 characters (limit: 1000).
 
 ---
 
